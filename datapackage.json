@@ -1,0 +1,307 @@
+{
+  "profile": "tabular-data-package",
+  "name": "us-cruise-port-parking-rates-2027",
+  "title": "2027 US Cruise Port Parking Rates & Park-and-Cruise Hotels Dataset",
+  "description": "Structured 2027 official terminal parking rates, off-site shuttle lots, terminals, and Park-and-Cruise hotel packages across 14 US cruise ports.",
+  "version": "2027.01",
+  "homepage": "https://portparkstay.app",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2027 US Cruise Port Parking Rates & Park-and-Cruise Hotels Dataset",
+      "path": "https://portparkstay.app"
+    }
+  ],
+  "resources": [
+    {
+      "name": "cruise_ports_summary",
+      "path": "data/cruise_ports_summary.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "All 14 major US cruise homeports with official/off-site 7-day parking rates and hotel baselines.",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "short_name",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "state",
+            "type": "string"
+          },
+          {
+            "name": "state_code",
+            "type": "string"
+          },
+          {
+            "name": "region",
+            "type": "string"
+          },
+          {
+            "name": "official_authority",
+            "type": "string"
+          },
+          {
+            "name": "official_parking_url",
+            "type": "string"
+          },
+          {
+            "name": "terminal_count",
+            "type": "integer"
+          },
+          {
+            "name": "parking_lot_count",
+            "type": "integer"
+          },
+          {
+            "name": "official_min_daily_usd",
+            "type": "integer"
+          },
+          {
+            "name": "official_max_daily_usd",
+            "type": "integer"
+          },
+          {
+            "name": "offsite_min_daily_usd",
+            "type": "integer"
+          },
+          {
+            "name": "official_7day_min_usd",
+            "type": "integer"
+          },
+          {
+            "name": "offsite_7day_min_usd",
+            "type": "integer"
+          },
+          {
+            "name": "max_7day_offsite_savings_usd",
+            "type": "integer"
+          },
+          {
+            "name": "hotel_count",
+            "type": "integer"
+          },
+          {
+            "name": "cheapest_hotel_nightly_usd",
+            "type": "integer"
+          },
+          {
+            "name": "nearest_airports",
+            "type": "string"
+          },
+          {
+            "name": "last_verified",
+            "type": "string"
+          },
+          {
+            "name": "portparkstay_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "cruise_port_parking_lots",
+      "path": "data/cruise_port_parking_lots.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "56 official pier garages and off-site shuttle parking lots across 14 US cruise ports.",
+      "schema": {
+        "fields": [
+          {
+            "name": "port_slug",
+            "type": "string"
+          },
+          {
+            "name": "port_name",
+            "type": "string"
+          },
+          {
+            "name": "lot_id",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "daily_rate_usd",
+            "type": "integer"
+          },
+          {
+            "name": "est_7day_usd",
+            "type": "integer"
+          },
+          {
+            "name": "covered",
+            "type": "boolean"
+          },
+          {
+            "name": "covered_option_available",
+            "type": "boolean"
+          },
+          {
+            "name": "distance_miles",
+            "type": "number"
+          },
+          {
+            "name": "transfer_type",
+            "type": "string"
+          },
+          {
+            "name": "shuttle_frequency",
+            "type": "string"
+          },
+          {
+            "name": "reservation_required",
+            "type": "boolean"
+          },
+          {
+            "name": "terminals_served",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "cruise_port_hotels",
+      "path": "data/cruise_port_hotels.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "70 Park-and-Cruise hotels with package fees, extra parking day rates, and cruise shuttle pricing.",
+      "schema": {
+        "fields": [
+          {
+            "name": "port_slug",
+            "type": "string"
+          },
+          {
+            "name": "port_name",
+            "type": "string"
+          },
+          {
+            "name": "hotel_id",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "brand",
+            "type": "string"
+          },
+          {
+            "name": "neighborhood",
+            "type": "string"
+          },
+          {
+            "name": "distance_miles",
+            "type": "number"
+          },
+          {
+            "name": "nightly_rate_usd",
+            "type": "integer"
+          },
+          {
+            "name": "cruise_parking_type",
+            "type": "string"
+          },
+          {
+            "name": "extra_parking_daily_rate_usd",
+            "type": "integer"
+          },
+          {
+            "name": "package_parking_flat_fee_usd",
+            "type": "integer"
+          },
+          {
+            "name": "cruise_shuttle",
+            "type": "string"
+          },
+          {
+            "name": "cruise_shuttle_fee_per_person_usd",
+            "type": "integer"
+          },
+          {
+            "name": "free_airport_shuttle",
+            "type": "boolean"
+          },
+          {
+            "name": "free_breakfast",
+            "type": "boolean"
+          },
+          {
+            "name": "cruise_parking_note",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "cruise_port_terminals",
+      "path": "data/cruise_port_terminals.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "29 US cruise port terminals with cruise lines served and street addresses.",
+      "schema": {
+        "fields": [
+          {
+            "name": "port_slug",
+            "type": "string"
+          },
+          {
+            "name": "port_name",
+            "type": "string"
+          },
+          {
+            "name": "terminal_name",
+            "type": "string"
+          },
+          {
+            "name": "cruise_lines",
+            "type": "string"
+          },
+          {
+            "name": "address",
+            "type": "string"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

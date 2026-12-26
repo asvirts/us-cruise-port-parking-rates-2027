@@ -1,0 +1,246 @@
+{
+  "metadata": {
+    "dataset": "us-cruise-port-parking-rates-2027",
+    "version": "2027.01",
+    "last_verified": "2026-12-25",
+    "currency": "USD",
+    "source": "PortParkStay",
+    "source_url": "https://portparkstay.app",
+    "license": "CC-BY-4.0",
+    "record_count": 29
+  },
+  "records": [
+    {
+      "port_slug": "galveston",
+      "port_name": "Port of Galveston",
+      "terminal_name": "Cruise Terminal 10",
+      "cruise_lines": "Royal Caribbean",
+      "address": "1014 Harborside Dr, Galveston, TX 77550",
+      "notes": "Dedicated zero-energy terminal built for Oasis-class and Icon-class Royal Caribbean ships with direct adjacent surface parking."
+    },
+    {
+      "port_slug": "galveston",
+      "port_name": "Port of Galveston",
+      "terminal_name": "Cruise Terminal 25",
+      "cruise_lines": "Carnival; Norwegian",
+      "address": "2502 Harborside Dr, Galveston, TX 77550",
+      "notes": "Primary Carnival homeport pier near the Historic Strand District; easiest walking access from the Express Lot and North Lot."
+    },
+    {
+      "port_slug": "galveston",
+      "port_name": "Port of Galveston",
+      "terminal_name": "Cruise Terminal 28",
+      "cruise_lines": "Carnival; Disney; Princess; MSC",
+      "address": "2702 Harborside Dr, Galveston, TX 77550",
+      "notes": "Adjacent to Terminal 25 along Harborside Drive; serves Disney seasonal sailings, Princess, MSC, and secondary Carnival departures."
+    },
+    {
+      "port_slug": "port-canaveral",
+      "port_name": "Port Canaveral",
+      "terminal_name": "Cruise Terminal 1",
+      "cruise_lines": "Royal Caribbean",
+      "address": "9050 Discovery Rd, Cape Canaveral, FL 32920",
+      "notes": "Flagship Royal Caribbean berth on the south side with an attached 1,000-space covered garage."
+    },
+    {
+      "port_slug": "port-canaveral",
+      "port_name": "Port Canaveral",
+      "terminal_name": "Cruise Terminal 3",
+      "cruise_lines": "Carnival",
+      "address": "220 Christopher Columbus Dr, Cape Canaveral, FL 32920",
+      "notes": "Carnival’s Launch Pad terminal hosting Mardi Gras and Vista-class ships with a dedicated 6-level garage."
+    },
+    {
+      "port_slug": "port-canaveral",
+      "port_name": "Port Canaveral",
+      "terminal_name": "Cruise Terminal 5 & 6",
+      "cruise_lines": "Carnival; Royal Caribbean; Princess",
+      "address": "9245 Charles M Rowland Dr, Cape Canaveral, FL 32920",
+      "notes": "North-side terminals serving multiple lines; easy access directly off SR 528."
+    },
+    {
+      "port_slug": "port-canaveral",
+      "port_name": "Port Canaveral",
+      "terminal_name": "Cruise Terminal 8 & 10",
+      "cruise_lines": "Disney; Norwegian; MSC",
+      "address": "9155 Charles M Rowland Dr, Cape Canaveral, FL 32920",
+      "notes": "Terminal 8 is Disney Cruise Line’s dedicated Art Deco terminal; Terminal 10 hosts Norwegian and MSC."
+    },
+    {
+      "port_slug": "miami",
+      "port_name": "PortMiami",
+      "terminal_name": "Terminal A (Crown of Miami)",
+      "cruise_lines": "Royal Caribbean",
+      "address": "2000 N Cruise Blvd, Miami, FL 33132",
+      "notes": "Iconic Royal Caribbean terminal with Garage A directly connected (~$35/day peak)."
+    },
+    {
+      "port_slug": "miami",
+      "port_name": "PortMiami",
+      "terminal_name": "Terminal B & C",
+      "cruise_lines": "Norwegian; MSC",
+      "address": "1751 N Cruise Blvd, Miami, FL 33132",
+      "notes": "Norwegian Pearl of Miami (Terminal B) and neighboring Terminal C with Garage C access."
+    },
+    {
+      "port_slug": "miami",
+      "port_name": "PortMiami",
+      "terminal_name": "Terminal D, E & F",
+      "cruise_lines": "Carnival",
+      "address": "1435 N Cruise Blvd, Miami, FL 33132",
+      "notes": "Carnival’s primary Miami berths served by Garage D and surface Lot E."
+    },
+    {
+      "port_slug": "miami",
+      "port_name": "PortMiami",
+      "terminal_name": "Terminal G, V & AA",
+      "cruise_lines": "Royal Caribbean; Virgin Voyages; MSC; Disney",
+      "address": "1015 N America Way, Miami, FL 33132",
+      "notes": "Terminal V serves Virgin Voyages; Terminal AA is MSC’s mega-terminal; Terminal G handles Royal Caribbean & Celebrity."
+    },
+    {
+      "port_slug": "fort-lauderdale",
+      "port_name": "Port Everglades (Fort Lauderdale)",
+      "terminal_name": "Terminal 2 & Terminal 4",
+      "cruise_lines": "Princess; Disney; Holland America",
+      "address": "2020 Eller Dr, Fort Lauderdale, FL 33316",
+      "notes": "Northport terminals directly connected to the Heron Garage; Terminal 4 is Disney’s year-round South Florida berth."
+    },
+    {
+      "port_slug": "fort-lauderdale",
+      "port_name": "Port Everglades (Fort Lauderdale)",
+      "terminal_name": "Terminal 18",
+      "cruise_lines": "Royal Caribbean",
+      "address": "2019 SE 20th St, Fort Lauderdale, FL 33316",
+      "notes": "Midport mega-terminal built for Oasis-class ships with its own adjacent surface lot and rapid check-in."
+    },
+    {
+      "port_slug": "fort-lauderdale",
+      "port_name": "Port Everglades (Fort Lauderdale)",
+      "terminal_name": "Terminal 25",
+      "cruise_lines": "Celebrity",
+      "address": "2025 SE 25th St, Fort Lauderdale, FL 33316",
+      "notes": "Celebrity Cruises’ sleek flagship Edge-class terminal served by the Midport Palm Garage."
+    },
+    {
+      "port_slug": "fort-lauderdale",
+      "port_name": "Port Everglades (Fort Lauderdale)",
+      "terminal_name": "Terminal 19, 21, 26 & 29",
+      "cruise_lines": "Holland America; Princess; Royal Caribbean; Cunard",
+      "address": "1850 Eller Dr, Fort Lauderdale, FL 33316",
+      "notes": "Midport berths sharing the Palm Garage with complimentary inter-terminal port shuttles if your ship returns to a different berth."
+    },
+    {
+      "port_slug": "tampa",
+      "port_name": "Port Tampa Bay",
+      "terminal_name": "Cruise Terminal 2",
+      "cruise_lines": "Carnival; Royal Caribbean; Celebrity",
+      "address": "651 Channelside Dr, Tampa, FL 33602",
+      "notes": "Directly across from the official Channelside Parking Garage and Sparkman Wharf."
+    },
+    {
+      "port_slug": "tampa",
+      "port_name": "Port Tampa Bay",
+      "terminal_name": "Cruise Terminal 3",
+      "cruise_lines": "Royal Caribbean; Norwegian; Margaritaville at Sea",
+      "address": "815 Channelside Dr, Tampa, FL 33602",
+      "notes": "Adjacent to the Florida Aquarium with easy walking access from the official garage."
+    },
+    {
+      "port_slug": "tampa",
+      "port_name": "Port Tampa Bay",
+      "terminal_name": "Cruise Terminal 6",
+      "cruise_lines": "Norwegian; Celebrity; Royal Caribbean",
+      "address": "1333 McKay St, Tampa, FL 33602",
+      "notes": "Slightly east along McKay Street; official garage offers a short free shuttle or 6-minute walk."
+    },
+    {
+      "port_slug": "new-orleans",
+      "port_name": "Port of New Orleans",
+      "terminal_name": "Erato Street Cruise Terminal",
+      "cruise_lines": "Carnival",
+      "address": "1100 Port of New Orleans Pl, New Orleans, LA 70130",
+      "notes": "Dedicated Carnival terminal featuring a 1,000-space covered garage built directly on top of the terminal—take the elevator straight down to embarkation."
+    },
+    {
+      "port_slug": "new-orleans",
+      "port_name": "Port of New Orleans",
+      "terminal_name": "Julia Street Cruise Terminal",
+      "cruise_lines": "Norwegian; Royal Caribbean; Disney",
+      "address": "920 Port of New Orleans Pl, New Orleans, LA 70130",
+      "notes": "Attached to the Riverwalk Outlets mall; served by the official Whale Lot and nearby Fulton Garage."
+    },
+    {
+      "port_slug": "seattle",
+      "port_name": "Port of Seattle",
+      "terminal_name": "Bell Street Cruise Terminal (Pier 66)",
+      "cruise_lines": "Norwegian; Oceania",
+      "address": "2225 Alaskan Way, Seattle, WA 98121",
+      "notes": "Right on the Downtown Seattle waterfront steps from Pike Place Market; served by the official Bell Street Pier Garage via skybridge."
+    },
+    {
+      "port_slug": "seattle",
+      "port_name": "Port of Seattle",
+      "terminal_name": "Smith Cove Cruise Terminal (Pier 91)",
+      "cruise_lines": "Royal Caribbean; Princess; Holland America; Celebrity; Carnival; Cunard",
+      "address": "2001 W Garfield St, Seattle, WA 98119",
+      "notes": "Handles 75%+ of Seattle’s Alaska sailings, located 3.5 miles north of Downtown in Magnolia/Interbay with a massive adjacent surface lot."
+    },
+    {
+      "port_slug": "cape-liberty",
+      "port_name": "Cape Liberty Cruise Port (Bayonne)",
+      "terminal_name": "Cape Liberty Cruise Terminal",
+      "cruise_lines": "Royal Caribbean; Celebrity",
+      "address": "4 Port Terminal Blvd, Bayonne, NJ 07002",
+      "notes": "Single modern terminal on the Bayonne peninsula with an attached multi-level covered garage and direct Statue of Liberty views on sail-away."
+    },
+    {
+      "port_slug": "baltimore",
+      "port_name": "Port of Baltimore",
+      "terminal_name": "Cruise Maryland Terminal (South Locust Point)",
+      "cruise_lines": "Carnival; Royal Caribbean; Norwegian",
+      "address": "2001 E McComas St, Baltimore, MD 21230",
+      "notes": "Single drive-in terminal directly off I-95 Exit 55 (Key Highway / McComas St). Drive up, drop luggage curbside with porters, and pull straight into the secured terminal surface lot."
+    },
+    {
+      "port_slug": "jacksonville",
+      "port_name": "JAXPORT (Jacksonville)",
+      "terminal_name": "JAXPORT Cruise Terminal",
+      "cruise_lines": "Carnival; Norwegian",
+      "address": "9810 August Dr, Jacksonville, FL 32226",
+      "notes": "Single-ship terminal right off I-295 / Heckscher Dr near the Dames Point Bridge. Fast curbside baggage drop and immediate access to the adjacent port lot."
+    },
+    {
+      "port_slug": "norfolk",
+      "port_name": "Port of Norfolk",
+      "terminal_name": "Half Moone Cruise & Celebration Center",
+      "cruise_lines": "Carnival",
+      "address": "1 Waterside Dr, Norfolk, VA 23510",
+      "notes": "Downtown waterfront terminal beside Battleship Wisconsin. Drop checked bags curbside at Half Moone FIRST before driving 5 minutes north to the official Cedar Grove cruise lot."
+    },
+    {
+      "port_slug": "mobile",
+      "port_name": "Port of Mobile",
+      "terminal_name": "Alabama Cruise Terminal",
+      "cruise_lines": "Carnival",
+      "address": "201 S Water St, Mobile, AL 36602",
+      "notes": "Modern terminal right off I-10 Exit 26B with an attached covered parking deck. Drive into the garage ground level for luggage drop, then park upstairs and take the elevator straight to check-in."
+    },
+    {
+      "port_slug": "long-beach",
+      "port_name": "Port of Long Beach",
+      "terminal_name": "Long Beach Cruise Terminal (Queen Mary Dome)",
+      "cruise_lines": "Carnival",
+      "address": "231 Windsor Way, Long Beach, CA 90802",
+      "notes": "Carnival’s dedicated Southern California terminal next to the RMS Queen Mary. Do NOT confuse with the Port of Los Angeles World Cruise Center in San Pedro (7 miles west)."
+    },
+    {
+      "port_slug": "los-angeles",
+      "port_name": "Port of Los Angeles (San Pedro)",
+      "terminal_name": "World Cruise Center (Berths 91, 92 & 93)",
+      "cruise_lines": "Royal Caribbean; Norwegian; Princess; Holland America; Cunard",
+      "address": "100 Swinford St, San Pedro, CA 90731",
+      "notes": "Located right at the southern terminus of the I-110 Harbor Freeway beneath the Vincent Thomas Bridge. Large secured surface lot sits directly across from Berths 92 and 93."
+    }
+  ]
+}
